@@ -24,7 +24,7 @@ MACERATE: rest the concentrate 14 days in a cool, dark cupboard, shaking gently 
 
 DILUTE: add 8 ml perfumer's alcohol to reach 10 ml total - about 18% fragrance, EDP strength. Rest 48 hours, chill 24 hours, then filter through a coffee filter if cloudy.
 
-SAFETY: patch-test one drop on your inner arm and wait 24 hours before wearing. Perfumer's alcohol is highly flammable - no flames, mix by an open window. Store upright, cool and dark, away from children and pets; use within 12 months."""
+SAFETY: patch-test one drop on your inner arm and wait 24 hours before wearing. Bergamot can make skin sun-sensitive, so keep sprayed skin out of strong sun for 12 hours. Perfumer's alcohol is highly flammable - no flames, mix by an open window. Store upright, cool and dark, away from children and pets; use within 12 months."""
 
 
 def output_path() -> str:
